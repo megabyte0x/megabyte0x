@@ -7,6 +7,7 @@
 - [ZIPs Tools](https://zips.tools) - ZIPs reader with better attribution.
 - [FinalNotes](https://finalnotes.page) - Real event based obituaries comics.
 - [HealthySync](https://healthysync.app) - Export your Apple HealthApp data to any database you want.
+- [Folio](https://folio.megabyte.sh) - A dictionary which makes you memorised the searched words.
 
 
 
