@@ -8,6 +8,7 @@
 - [FinalNotes](https://finalnotes.page) - Real event based obituaries comics.
 - [HealthySync](https://healthysync.app) - Export your Apple HealthApp data to any database you want.
 - [Folio](https://folio.megabyte.sh) - A dictionary which makes you memorised the searched words.
+- [XStreak](https://xstreak.megabyte.sh) - A chrome extension for counting streak for not using blocked URLs.
 
 
 
